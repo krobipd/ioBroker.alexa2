@@ -31,7 +31,8 @@
     "url": "https://github.com/Apollon77/ioBroker.alexa2"
   },
   "dependencies": {
-    "alexa-remote2": "^8.1.0",
+    "alexa-remote2": "8.1.1",
+    "alexa-cookie2": "https://github.com/krobipd/alexa-cookie/tarball/566c6ef041b910b26b8ce3b2e0ee739ae84663af",
     "https": "^1.0.0",
     "nearest-color": "^0.4.4",
     "@iobroker/adapter-core": "^3.3.2",
